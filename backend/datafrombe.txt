@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-01-15T20:11:26.421336100",
+  "status": 200,
+  "message": "OK",
+  "area": {
+    "zipcode": 85281,
+    "city": "Tempe",
+    "population": 20000,
+    "safety": 3,
+    "publicEdu": 4.5,
+    "affordability": 4.7,
+    "traits": [
+      "one",
+      "two",
+      "three"
+    ],
+    "description": "I like the college vibe"
+  }
+}
+
+state → props → effects
+The useEffect Hook allows you to perform side effects in your components.
+Some examples of side effects are: fetching data, directly updating the DOM, and timers.
+
+dataList 와 data로 cityName과 json.stringify를 어떻게 할지..

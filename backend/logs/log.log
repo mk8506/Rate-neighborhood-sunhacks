@@ -1,0 +1,100 @@
+[INFO ] 26-01-16 00:13:27 [ProjectApplication:53] - Starting ProjectApplication using Java 21.0.7 with PID 16312 (D:\My_Programming\SunhacksFull\backend\build\classes\java\main started by SienMinj in D:\My_Programming\SunhacksFull\backend)
+[DEBUG] 26-01-16 00:13:27 [ProjectApplication:54] - Running with Spring Boot v3.5.6, Spring v6.2.11
+[INFO ] 26-01-16 00:13:27 [ProjectApplication:652] - No active profile set, falling back to 1 default profile: "default"
+[WARN ] 26-01-16 00:13:33 [JpaBaseConfiguration$JpaWebConfiguration:258] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[INFO ] 26-01-16 00:13:34 [ProjectApplication:59] - Started ProjectApplication in 8.348 seconds (process running for 9.288)
+[DEBUG] 26-01-16 00:14:44 [selectList:135] - ==>  Preparing: SELECT * FROM area_ratings
+[DEBUG] 26-01-16 00:14:44 [selectList:135] - ==> Parameters: 
+[DEBUG] 26-01-16 00:14:44 [selectList:135] - <==      Total: 2
+[DEBUG] 26-01-16 00:15:30 [selectList:135] - ==>  Preparing: SELECT * FROM area_ratings
+[DEBUG] 26-01-16 00:15:30 [selectList:135] - ==> Parameters: 
+[DEBUG] 26-01-16 00:15:30 [selectList:135] - <==      Total: 2
+[DEBUG] 26-01-16 00:16:01 [selectList:135] - ==>  Preparing: SELECT * FROM area_ratings
+[DEBUG] 26-01-16 00:16:01 [selectList:135] - ==> Parameters: 
+[DEBUG] 26-01-16 00:16:01 [selectList:135] - <==      Total: 2
+[DEBUG] 26-01-16 00:16:06 [selectList:135] - ==>  Preparing: SELECT * FROM area_ratings
+[DEBUG] 26-01-16 00:16:06 [selectList:135] - ==> Parameters: 
+[DEBUG] 26-01-16 00:16:06 [selectList:135] - <==      Total: 2
+[DEBUG] 26-01-16 00:16:18 [selectList:135] - ==>  Preparing: SELECT * FROM area_ratings
+[DEBUG] 26-01-16 00:16:18 [selectList:135] - ==> Parameters: 
+[DEBUG] 26-01-16 00:16:18 [selectList:135] - <==      Total: 2
+[DEBUG] 26-01-16 00:17:40 [selectList:135] - ==>  Preparing: SELECT * FROM area_ratings
+[DEBUG] 26-01-16 00:17:40 [selectList:135] - ==> Parameters: 
+[DEBUG] 26-01-16 00:17:40 [selectList:135] - <==      Total: 2
+[DEBUG] 26-01-16 00:26:45 [selectList:135] - ==>  Preparing: SELECT * FROM area_ratings
+[DEBUG] 26-01-16 00:26:45 [selectList:135] - ==> Parameters: 
+[DEBUG] 26-01-16 00:26:45 [selectList:135] - <==      Total: 2
+[DEBUG] 26-01-16 00:26:50 [selectList:135] - ==>  Preparing: SELECT * FROM area_ratings
+[DEBUG] 26-01-16 00:26:50 [selectList:135] - ==> Parameters: 
+[DEBUG] 26-01-16 00:26:50 [selectList:135] - <==      Total: 2
+[DEBUG] 26-01-16 00:26:52 [selectList:135] - ==>  Preparing: SELECT * FROM area_ratings
+[DEBUG] 26-01-16 00:26:52 [selectList:135] - ==> Parameters: 
+[DEBUG] 26-01-16 00:26:52 [selectList:135] - <==      Total: 2
+[DEBUG] 26-01-16 00:27:13 [selectList:135] - ==>  Preparing: SELECT * FROM area_ratings
+[DEBUG] 26-01-16 00:27:13 [selectList:135] - ==> Parameters: 
+[DEBUG] 26-01-16 00:27:13 [selectList:135] - <==      Total: 2
+[DEBUG] 26-01-16 00:27:44 [selectItem:135] - ==>  Preparing: SELECT * FROM area_ratings WHERE zipcode = ?
+[DEBUG] 26-01-16 00:27:44 [selectItem:135] - ==> Parameters: 85281(Integer)
+[DEBUG] 26-01-16 00:27:44 [selectItem:135] - <==      Total: 1
+[DEBUG] 26-01-16 00:28:18 [selectItem:135] - ==>  Preparing: SELECT * FROM area_ratings WHERE zipcode = ?
+[DEBUG] 26-01-16 00:28:18 [selectItem:135] - ==> Parameters: 85281(Integer)
+[DEBUG] 26-01-16 00:28:18 [selectItem:135] - <==      Total: 1
+[DEBUG] 26-01-16 00:28:21 [selectList:135] - ==>  Preparing: SELECT * FROM area_ratings
+[DEBUG] 26-01-16 00:28:21 [selectList:135] - ==> Parameters: 
+[DEBUG] 26-01-16 00:28:21 [selectList:135] - <==      Total: 2
+[DEBUG] 26-01-16 00:28:44 [selectList:135] - ==>  Preparing: SELECT * FROM area_ratings
+[DEBUG] 26-01-16 00:28:44 [selectList:135] - ==> Parameters: 
+[DEBUG] 26-01-16 00:28:44 [selectList:135] - <==      Total: 2
+[DEBUG] 26-01-16 00:29:25 [selectList:135] - ==>  Preparing: SELECT * FROM area_ratings
+[DEBUG] 26-01-16 00:29:25 [selectList:135] - ==> Parameters: 
+[DEBUG] 26-01-16 00:29:25 [selectList:135] - <==      Total: 2
+[DEBUG] 26-01-16 00:29:40 [selectList:135] - ==>  Preparing: SELECT * FROM area_ratings
+[DEBUG] 26-01-16 00:29:40 [selectList:135] - ==> Parameters: 
+[DEBUG] 26-01-16 00:29:40 [selectList:135] - <==      Total: 2
+[DEBUG] 26-01-16 00:29:46 [selectList:135] - ==>  Preparing: SELECT * FROM area_ratings
+[DEBUG] 26-01-16 00:29:46 [selectList:135] - ==> Parameters: 
+[DEBUG] 26-01-16 00:29:46 [selectList:135] - <==      Total: 2
+[DEBUG] 26-01-16 00:29:46 [selectList:135] - ==>  Preparing: SELECT * FROM area_ratings
+[DEBUG] 26-01-16 00:29:46 [selectList:135] - ==> Parameters: 
+[DEBUG] 26-01-16 00:29:46 [selectList:135] - <==      Total: 2
+[DEBUG] 26-01-16 00:29:48 [selectList:135] - ==>  Preparing: SELECT * FROM area_ratings
+[DEBUG] 26-01-16 00:29:48 [selectList:135] - ==> Parameters: 
+[DEBUG] 26-01-16 00:29:48 [selectList:135] - <==      Total: 2
+[DEBUG] 26-01-16 00:29:49 [selectList:135] - ==>  Preparing: SELECT * FROM area_ratings
+[DEBUG] 26-01-16 00:29:49 [selectList:135] - ==> Parameters: 
+[DEBUG] 26-01-16 00:29:49 [selectList:135] - <==      Total: 2
+[DEBUG] 26-01-16 00:30:22 [selectList:135] - ==>  Preparing: SELECT * FROM area_ratings
+[DEBUG] 26-01-16 00:30:22 [selectList:135] - ==> Parameters: 
+[DEBUG] 26-01-16 00:30:22 [selectList:135] - <==      Total: 2
+[DEBUG] 26-01-16 00:31:05 [selectList:135] - ==>  Preparing: SELECT * FROM area_ratings
+[DEBUG] 26-01-16 00:31:05 [selectList:135] - ==> Parameters: 
+[DEBUG] 26-01-16 00:31:05 [selectList:135] - <==      Total: 2
+[DEBUG] 26-01-16 00:31:06 [selectList:135] - ==>  Preparing: SELECT * FROM area_ratings
+[DEBUG] 26-01-16 00:31:06 [selectList:135] - ==> Parameters: 
+[DEBUG] 26-01-16 00:31:06 [selectList:135] - <==      Total: 2
+[DEBUG] 26-01-16 00:31:08 [selectList:135] - ==>  Preparing: SELECT * FROM area_ratings
+[DEBUG] 26-01-16 00:31:08 [selectList:135] - ==> Parameters: 
+[DEBUG] 26-01-16 00:31:08 [selectList:135] - <==      Total: 2
+[DEBUG] 26-01-16 00:31:12 [selectList:135] - ==>  Preparing: SELECT * FROM area_ratings
+[DEBUG] 26-01-16 00:31:12 [selectList:135] - ==> Parameters: 
+[DEBUG] 26-01-16 00:31:12 [selectList:135] - <==      Total: 2
+[DEBUG] 26-01-16 00:31:20 [selectList:135] - ==>  Preparing: SELECT * FROM area_ratings
+[DEBUG] 26-01-16 00:31:20 [selectList:135] - ==> Parameters: 
+[DEBUG] 26-01-16 00:31:20 [selectList:135] - <==      Total: 2
+[INFO ] 26-01-16 00:31:27 [ProjectApplication:53] - Starting ProjectApplication using Java 21.0.7 with PID 19768 (D:\My_Programming\SunhacksFull\backend\build\classes\java\main started by SienMinj in D:\My_Programming\SunhacksFull\backend)
+[DEBUG] 26-01-16 00:31:27 [ProjectApplication:54] - Running with Spring Boot v3.5.6, Spring v6.2.11
+[INFO ] 26-01-16 00:31:27 [ProjectApplication:652] - No active profile set, falling back to 1 default profile: "default"
+[WARN ] 26-01-16 00:31:33 [JpaBaseConfiguration$JpaWebConfiguration:258] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[INFO ] 26-01-16 00:31:34 [ProjectApplication:59] - Started ProjectApplication in 8.403 seconds (process running for 8.983)
+[DEBUG] 26-01-16 00:31:34 [selectList:135] - ==>  Preparing: SELECT * FROM area_ratings
+[DEBUG] 26-01-16 00:31:34 [selectList:135] - ==> Parameters: 
+[DEBUG] 26-01-16 00:31:35 [selectList:135] - <==      Total: 2
+[DEBUG] 26-01-16 00:31:35 [selectList:135] - ==>  Preparing: SELECT * FROM area_ratings
+[DEBUG] 26-01-16 00:31:35 [selectList:135] - ==> Parameters: 
+[DEBUG] 26-01-16 00:31:35 [selectList:135] - <==      Total: 2
+[DEBUG] 26-01-16 00:31:37 [selectList:135] - ==>  Preparing: SELECT * FROM area_ratings
+[DEBUG] 26-01-16 00:31:37 [selectList:135] - ==> Parameters: 
+[DEBUG] 26-01-16 00:31:37 [selectList:135] - <==      Total: 2
+[DEBUG] 26-01-16 00:31:42 [selectList:135] - ==>  Preparing: SELECT * FROM area_ratings
+[DEBUG] 26-01-16 00:31:42 [selectList:135] - ==> Parameters: 
+[DEBUG] 26-01-16 00:31:42 [selectList:135] - <==      Total: 2
